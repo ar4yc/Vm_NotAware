@@ -145,7 +145,7 @@
   * Press `Ctrl + R`, set search to `VMware-%s` and replace with `Asus  -%s` (keep exact length)
   * Save the file with Ctrl + S
 
-### Setup & VMX Configuration   
+### Setup   
 9. **After Windows Installation**   
    Once Windows is installed, remove the CD/DVD drive entirely from the VM settings. Do **not** install VMware Tools.
 

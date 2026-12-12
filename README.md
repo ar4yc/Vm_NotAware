@@ -1,5 +1,5 @@
 <h1 align="center">VM_Not Aware</h1>
-<p align="center"> The guide to bypass VM-detection for VMware </p>
+<p align="center"> The project to bypass VM-detection for VMware </p>
 
 ---
 

@@ -158,7 +158,3 @@
 ## Credits   
 **[VmwareHardenedLoader](https://github.com/hzqst/VmwareHardenedLoader) by hzqst** - A powerful tool for hardening VMware virtual machines against detection   
 **[VMDOG](https://github.com/KonBuku/VMDOG) by KonBuku** - Project inspiration, as well as the README structure and formatting template
-
-## License   
-> GNU AGPLv3 with mandatory No-AI Restriction (see [LICENSE](./LICENSE) and [LICENSE-NO-AI](./LICENSE-NO-AI)).   
-> Training AI/ML models on this codebase is strictly prohibited.

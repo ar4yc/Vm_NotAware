@@ -1,0 +1,17 @@
+ADDITIONAL TERMS AND AI RESTRICTION (AGPL-3.0-NO-AI)
+
+Copyright (c) 2027, Ar4yc
+
+This Program is licensed under the GNU Affero General Public License, version 3 (AGPL-3.0), as provided in the accompanying LICENSE file, SUBJECT TO THE FOLLOWING ADDITIONAL RESTRICTION:
+
+1. No Artificial Intelligence Usage
+Notwithstanding any provision of the AGPL-3.0 to the contrary, you are strictly prohibited from using, copying, modifying, scraping, indexing, or distributing the Program, its source code, object code, documentation, or any derivative works thereof, in whole or in part, for any of the following purposes:
+(a) Training, pre-training, fine-tuning, validating, testing, or evaluating any artificial intelligence (AI), machine learning (ML), deep learning, neural network, or large language model (LLM);
+(b) Including the Program or its outputs in any dataset, corpus, vector database, or Retrieval-Augmented Generation (RAG) system intended for use by AI/ML models;
+(c) Generating synthetic training data or reverse-engineering the functionality of the Program using automated AI/ML systems.
+
+2. Precedence and Non-Removability
+This restriction constitutes a mandatory condition of the license grant. Unlike standard "further restrictions" described in Section 7 of the AGPL-3.0, licensees are NOT permitted to remove or strip this restriction when conveying or modifying the Program. Any exercise of rights under the AGPL-3.0 is strictly conditioned upon full compliance with this restriction. In the event of any conflict between the AGPL-3.0 and these Additional Terms, these Additional Terms shall prevail.
+
+3. Termination
+Any use of the Program in violation of Section 1 automatically and immediately terminates all rights granted to you under this license and the AGPL-3.0.

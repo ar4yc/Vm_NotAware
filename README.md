@@ -57,7 +57,7 @@
    acpi.passthru.cpu = "TRUE"
    chipset.useAcpiBattery = "FALSE"
    chipset.useApmBattery = "FALSE"
-   uuid.bios = "aa 11 bb 22 cc 33 dd 44-ee 55 ff 66 aa 77 bb 88"
+   uuid.bios = "42 19 8f 3c 71 a0 4e 9b-84 d2 11 09 5c 7e 3a 21"
 
    pciBridge0.present = "FALSE"
    serial0.autodetect = "FALSE"
@@ -72,9 +72,9 @@
    ide0.present = "FALSE"
    vmci0.present = "FALSE"
    sata0.present = "FALSE"
-   usb_xhci.present = "FALSE"
+   usb_xhci.present = "TRUE"
    vmmouse.present = "FALSE"
-   usb_xhci:4.present = "FALSE"
+   usb_xhci:4.present = "TRUE"
 
    vhv.enable = "FALSE"
    hypervisor.cpuid.v0 = "FALSE"
@@ -140,7 +140,7 @@
    ethernet0.virtualDev = "e1000e"
    ethernet0.ignoreDeviceGuid = "TRUE"
    ethernet0.addressType = "static"
-   ethernet0.address = "00:16:02:A6:87:3B"
+   ethernet0.address = "00:1B:21:7C:4E:9A"
    ethernet0.checkMACAddress = "false"
 
    mem.hotadd = "FALSE"

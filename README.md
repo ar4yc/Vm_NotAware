@@ -41,6 +41,9 @@
    Firmware-Folder VMware located at:
    * **Windows:** `C:\Program Files (x86)\VMware\VMware Workstation\x64`
    * **Linux:** `/usr/lib/vmware/roms`
+     >  **You'll need write permissions:**   
+     > `sudo chown -R $USER:$USER /usr/lib/vmware/roms`
+
 
 7. **Editing .VMX file**   
    Edit the `.vmx` file and append the following lines at the bottom (check for duplicate parameters and replace existing ones):
@@ -114,7 +117,19 @@
    isolation.tools.setGUIOptions.enable = "FALSE"
    isolation.tools.hgfs.disable = "TRUE"
    isolation.tools.autoInstall.disable = "TRUE"
+   isolation.tools.ghi.autologon.disable = "TRUE"
+   isolation.tools.memSchedFakeSampleStats.disable = "TRUE"
+   isolation.tools.getCreds.disable = "TRUE"
+   isolation.tools.ghi.trayicon.disable = "TRUE"
+   isolation.tools.unity.disable = "TRUE"
+   isolation.tools.unityInterlockOperation.disable = "TRUE"
+   isolation.tools.unity.push.update.disable = "TRUE"
+   isolation.tools.unity.taskbar.disable = "TRUE"
+   isolation.tools.unityActive.disable = "TRUE"
+   isolation.tools.vmxDnDVersionGet.disable = "TRUE"
+   isolation.tools.guestDnDVersionSet.disable = "TRUE"
    monitor_control.restrict_backdoor = "TRUE"
+
    logging = "FALSE"
 
    disk.enableUUID = "TRUE"
@@ -150,11 +165,11 @@
    Once Windows is installed, remove the CD/DVD drive entirely from the VM settings. Do **not** install VMware Tools.
 
 10. **Hardened Loader Setup**   
-   Download and extract [VmwareHardenedLoader](https://github.com/hzqst/VmwareHardenedLoader).  
+   Download and extract [VmwareHardenedLoader](https://github.com/brunusansi/VmwareHardenedLoader).  
    Run the `install.bat` from the `bin` folder as Administrator.  
    After the script completes, reboot and then shut down the VM.
 ---
 
 ## Credits   
-**[VmwareHardenedLoader](https://github.com/hzqst/VmwareHardenedLoader) by hzqst** - A powerful tool for hardening VMware virtual machines against detection   
+**[VmwareHardenedLoader](https://github.com/brunusansi/VmwareHardenedLoader) fork by brunusansi** - A powerful tool for hardening VMware virtual machines against detection   
 **[VMDOG](https://github.com/KonBuku/VMDOG) by KonBuku** - Project inspiration, as well as the README structure and formatting template

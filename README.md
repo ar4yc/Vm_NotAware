@@ -99,7 +99,7 @@
    svga.autodetect = "FALSE"
    svga.graphicsMemoryKB = "4194304"
    tools.syncTime = "FALSE"
-   tools.remindInstall = "TRUE"
+   tools.remindInstall = "FALSE"
    tools.upgrade.policy = "manual"
    time.synchronize.continue = "FALSE"
    time.synchronize.restore = "FALSE"

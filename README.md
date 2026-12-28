@@ -7,7 +7,7 @@
 
 * VMware Workstation
 * A Windows 10 installation ISO
-* [VmwareHardenedLoader](https://github.com/hzqst/VmwareHardenedLoader) for additional hardening  
+* [VmwareHardenedLoader](https://github.com/brunusansi/VmwareHardenedLoader) for additional hardening  
 
 ---
 
